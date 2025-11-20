@@ -113,7 +113,7 @@ ReactDOM.render(
   <FacebookLogin
     appId="1088597931155576"
     autoLoad={true}
-    fields="name,email,picture"
+    fields popy das,email,picture"
     callback={responseFacebook}
     cssClass="my-facebook-button-class"
     icon={<TiSocialFacebookCircular />}
